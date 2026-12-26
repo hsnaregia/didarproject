@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>پنل مدیریت نمایشی | دیدار</title>
 </head>
 <body>
-    <div class="container">
+    <main class="container">
+        <p class="demo-notice">این صفحه یک نمونه نمایشی است و به حساب‌ها یا نشست‌های واقعی متصل نیست.</p>
         
         <div class="panel-1">
             <div class="user-part">
@@ -22,18 +23,19 @@
 
             <!-- users works -->
             <div class="user-options">
-                <a href="" class="user-option-links">حساب کاربری</a>
-                <a href="" class="user-option-links">شارژ حساب</a>
-                <a href="" class="user-option-links">تغییرات حساب کاربری</a>
+                <span class="user-option-links" aria-disabled="true">حساب کاربری</span>
+                <span class="user-option-links" aria-disabled="true">شارژ حساب</span>
+                <span class="user-option-links" aria-disabled="true">تغییرات حساب کاربری</span>
             </div>
         </div>
         <div class="panel-2">
            <div class="sessions">
-            <div class="join"><div class="join-name"><p>user 1</p></div><div class="join-button"><a href=""><input type="button" value="join"></a></div></div>
-            <div class="join"><div class="join-name"><p>user 2</p></div><div class="join-button"><a href=""><input type="button" value="join"></a></div></div>
-            <div class="join"><div class="join-name"><p>user 3</p></div><div class="join-button"><a href=""><input type="button" value="join"></a></div></div>
+            <div class="join"><div class="join-name"><p>user 1</p></div><div class="join-button"><button type="button" disabled>غیرفعال</button></div></div>
+            <div class="join"><div class="join-name"><p>user 2</p></div><div class="join-button"><button type="button" disabled>غیرفعال</button></div></div>
+            <div class="join"><div class="join-name"><p>user 3</p></div><div class="join-button"><button type="button" disabled>غیرفعال</button></div></div>
         </div>
         </div>
     </div>
+    </main>
 </body>
 </html>
